@@ -1,0 +1,4 @@
+Deal Name,Purchase Price,Improvement Budget,Soft Costs,Exit Value,Hold Years,Selling Cost %,Senior Debt,Senior Rate,Mezz Debt,Mezz Rate,Preferred Equity,Pref Return,Common Equity
+Sample Value-Add Deal,5000000,1500000,500000,8500000,3,3.00,4200000,8.50,900000,13.00,800000,10.00,1100000
+Higher Leverage Deal,5000000,1750000,600000,8500000,3,3.00,4750000,9.00,1100000,14.00,650000,10.00,850000
+Conservative Structure,5000000,1500000,500000,8750000,3,3.00,3750000,8.25,600000,12.00,900000,9.00,1750000

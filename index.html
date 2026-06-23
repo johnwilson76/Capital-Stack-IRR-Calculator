@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capital Stack / IRR Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Capital Stack / IRR Calculator</h1>
+    <p class="intro">
+      Model senior debt, mezzanine debt, preferred equity, common equity, exit value, equity multiple, and estimated IRR.
+    </p>
+
+    <section class="card">
+      <h2>Project Inputs</h2>
+
+      <label>
+        Purchase Price
+        <input id="purchasePrice" type="number" value="5000000" />
+      </label>
+
+      <label>
+        Improvement / Development Budget
+        <input id="improvementBudget" type="number" value="1500000" />
+      </label>
+
+      <label>
+        Soft Costs / Closing Costs
+        <input id="softCosts" type="number" value="500000" />
+      </label>
+
+      <label>
+        Exit Value
+        <input id="exitValue" type="number" value="8500000" />
+      </label>
+
+      <label>
+        Hold Period in Years
+        <input id="holdYears" type="number" step="0.25" value="3" />
+      </label>
+
+      <label>
+        Selling Costs at Exit (%)
+        <input id="sellingCostPercent" type="number" step="0.01" value="3.00" />
+      </label>
+    </section>
+
+    <section class="card">
+      <h2>Capital Stack Inputs</h2>
+
+      <label>
+        Senior Debt Amount
+        <input id="seniorDebt" type="number" value="4200000" />
+      </label>
+
+      <label>
+        Senior Debt Annual Interest Rate (%)
+        <input id="seniorRate" type="number" step="0.01" value="8.50" />
+      </label>
+
+      <label>
+        Mezzanine Debt Amount
+        <input id="mezzDebt" type="number" value="900000" />
+      </label>
+
+      <label>
+        Mezzanine Debt Annual Interest Rate (%)
+        <input id="mezzRate" type="number" step="0.01" value="13.00" />
+      </label>
+
+      <label>
+        Preferred Equity Amount
+        <input id="prefEquity" type="number" value="800000" />
+      </label>
+
+      <label>
+        Preferred Equity Annual Return (%)
+        <input id="prefReturn" type="number" step="0.01" value="10.00" />
+      </label>
+
+      <label>
+        Common Equity Amount
+        <input id="commonEquity" type="number" value="1100000" />
+      </label>
+
+      <button onclick="calculateCapitalStack()">Calculate Capital Stack</button>
+    </section>
+
+    <section class="card results">
+      <h2>Results</h2>
+      <div id="results">
+        <p>Enter assumptions and click <strong>Calculate Capital Stack</strong>.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How to Read This</h2>
+      <p>
+        The capital stack shows who gets paid first and who takes the most risk. Senior debt is usually the lowest-risk layer,
+        while common equity is usually the highest-risk layer because it receives only the residual value after all other claims are paid.
+      </p>
+    </section>
+  </main>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
